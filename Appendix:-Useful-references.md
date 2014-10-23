@@ -10,3 +10,5 @@ Git, Tortoise, github
 Python
 * [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)
 * [How To Think Like a Computer Scientist](http://interactivepython.org/runestone/static/thinkcspy/toc.html#)
+* [Online Python Tutor](http://pythontutor.com/)
+* [Execute Python Script Online (Python 2.7.4)](http://www.compileonline.com/execute_python_online.php)
